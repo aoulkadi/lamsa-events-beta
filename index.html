@@ -334,6 +334,12 @@
         font-weight: 700; color: var(--accent-deep); font-size: 1.15rem; line-height: 1.4;
       }
       .g-price .price-pill .en { font-size: 1rem; color: var(--gold); line-height: 1.25; }
+      /* small note under a price (e.g. transport not included) */
+      .g-price .price-note {
+        display: block; margin-top: .3rem;
+        font-size: .88rem; line-height: 1.5; color: var(--ink-soft);
+      }
+      .g-price .price-note .en { font-size: .92rem; line-height: 1.3; color: var(--ink-soft); }
       /* rent / sale badge — sits under the photo(s), directly above the
          price, Arabic with its English underneath. Every item has this
          slot; a badge is only shown once that item is decided:
@@ -767,8 +773,9 @@
             <div class="item-grid">
               <article class="g-card">
                 <!-- One buffet, three photos: swipe sideways between them,
-                     like an Instagram post. «للبيع / For Sale» badge under the
-                     photos, price directly under it, no description. -->
+                     like an Instagram post. «للكراء / For Rent» badge under the
+                     photos, price directly under it with a small transport
+                     note, no description. -->
                 <div class="g-carousel" dir="ltr">
                   <div class="g-track" tabindex="0" role="region" aria-roledescription="carousel" aria-label="صور البوفيه — مرّروا أفقياً لعرض باقي الصور">
                     <div class="g-slide" role="group" aria-label="صورة 1 من 3">
@@ -788,8 +795,8 @@
                     <button class="g-dot" type="button" aria-label="الصورة 3"></button>
                   </div>
                 </div>
-                <div class="g-badge"><span class="badge-pill is-sale">للبيع<span class="en" lang="en">For Sale</span></span></div>
-                <div class="g-price"><span class="price-pill">1000 درهم<span class="en" lang="en">1000 DH</span></span></div>
+                <div class="g-badge"><span class="badge-pill is-rent">للكراء<span class="en" lang="en">For Rent</span></span></div>
+                <div class="g-price"><span class="price-pill">700 درهم<span class="en" lang="en">700 DH</span></span><span class="price-note">غير شامل مصاريف النقل<span class="en" lang="en">Transport not included</span></span></div>
               </article>
               <article class="g-card">
                 <div class="g-media" aria-hidden="true">
